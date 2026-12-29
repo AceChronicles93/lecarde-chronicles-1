@@ -139,6 +139,13 @@ https://discord.gg/uAVxVqmZXx
 
 ### Update History ###
 
+ #### [0.7.3] - 2027/1/1 #### 
+
+`FIXED` - Inner yard boss: A very rare glitch which only occurs on a specific version of Windows 10 22H2 (OS version number 19045.6466) 
+so that the [boss fight starts] event now always work on this specific OS version number. (Aceearly1993)
+
+
+
  #### [0.7.2] - 2026/11/24 #### 
 
 `CHANGED` - Hurt box: To make the game more fair, Now you can slide through the lower bullet if Skeleton gunman decided to crouch and fire a bullet, like in the second game.    (Aceearly1993)  
