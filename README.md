@@ -142,7 +142,11 @@ https://discord.gg/uAVxVqmZXx
  #### [0.7.3] - 2027/1/1 #### 
 
 `FIXED` - Inner yard boss: A very rare glitch which only occurs on a specific version of Windows 10 22H2 (OS version number 19045.6466) 
-so that the [boss fight starts] event now always work on this specific OS version number. (Aceearly1993)
+so that the [boss fight starts] event now always work on this specific OS version number. (Aceearly1993)  
+`FIXED` - Hidden screen: if exit from the hidden screen, the game now executed a soft reset instead of a scene jump in order to get rid of a sound glitch
+without tampering anything else in the vanilla's sound system.  (Aceearly1993)  
+`FIXED` - Kathatrina's quareters boss: Added regulations for boss phase 2 in the same vein of previously added regulations to phase 1
+as an attempt to let the boss not run off too far from the action scene.  (Aceearly1993)  
 
 
 
